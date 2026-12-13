@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinical-dta"
+version = "1.0.0"
+description = "Diagnostic test accuracy bivariate meta-analysis with SROC and Deeks' test (pure stdlib)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "clinical-dta contributors" }]
+keywords = [
+    "diagnostic-test-accuracy",
+    "meta-analysis",
+    "bivariate-model",
+    "reitsma",
+    "hsroc",
+    "sroc",
+    "deeks-funnel-plot",
+    "evidence-synthesis",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+clinical-dta = "clinical_dta.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/871922384/clinical-diagnostic-meta-cli"
+Repository = "https://github.com/871922384/clinical-diagnostic-meta-cli"
+Issues = "https://github.com/871922384/clinical-diagnostic-meta-cli/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+clinical_dta = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

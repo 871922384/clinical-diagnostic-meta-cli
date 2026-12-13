@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clinical-dta: Diagnostic Test Accuracy Bivariate Meta-Analysis & SROC CLI"
+version: 1.0.0
+date-released: 2026-12-13
+type: software
+license: MIT
+abstract: >-
+  A pure standard-library Python 3.10+ implementation of the Reitsma (2005)
+  bivariate random-effects model for diagnostic test accuracy meta-analysis,
+  with SROC curves, confidence and prediction regions, Deeks' funnel plot
+  asymmetry test, and deterministic publication-grade SVG rendering.
+authors:
+  - name: "clinical-dta contributors"
+repository-code: "https://github.com/871922384/clinical-diagnostic-meta-cli"
+url: "https://github.com/871922384/clinical-diagnostic-meta-cli"
+keywords:
+  - diagnostic test accuracy
+  - meta-analysis
+  - bivariate model
+  - SROC
+  - Deeks test
+  - evidence synthesis
+references:
+  - type: article
+    title: "Bivariate analysis of sensitivity and specificity produces informative summary measures in diagnostic reviews"
+    authors:
+      - family-names: Reitsma
+        given-names: J. B.
+      - family-names: Glas
+        given-names: A. S.
+      - family-names: Rutjes
+        given-names: A. W. S.
+      - family-names: Scholten
+        given-names: R. J. P. M.
+      - family-names: Bossuyt
+        given-names: P. M.
+      - family-names: Zwinderman
+        given-names: A. H.
+    journal: "Journal of Clinical Epidemiology"
+    volume: 58
+    issue: 10
+    start: 982
+    end: 990
+    year: 2005
+  - type: article
+    title: "The performance of tests of publication bias and other sample size effects in systematic reviews of diagnostic test accuracy was assessed"
+    authors:
+      - family-names: Deeks
+        given-names: J. J.
+      - family-names: Macaskill
+        given-names: P.
+      - family-names: Irwig
+        given-names: L.
+    journal: "Journal of Clinical Epidemiology"
+    volume: 58
+    issue: 9
+    start: 882
+    end: 893
+    year: 2005
